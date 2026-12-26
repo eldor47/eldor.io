@@ -16,7 +16,7 @@ import VideoCard from "./VideoCard";
 const pageTitle = "eldor | Minecraft Speedrunner | eldor.io";
 const pageDescription =
   "eldor is a Minecraft speedrunner and MCSR Ranked creator (IGN eldooor). Official site for YouTube videos, TikToks, live Elo, and streams at eldor.io.";
-const ogImage = "https://i.ytimg.com/vi/geoT1Gus6jo/maxresdefault.jpg";
+const ogImage = "https://i.ytimg.com/vi/k8hZ-pNhgXQ/maxresdefault.jpg";
 
 const jsonLd = {
   "@context": "https://schema.org",
